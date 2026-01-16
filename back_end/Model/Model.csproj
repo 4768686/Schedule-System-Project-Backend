@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+		<Compile Remove="Dto\新文件夹1\**" />
+		<Compile Remove="Dto\新文件夹2\**" />
+		<Compile Remove="Dto\新文件夹5\**" />
+		<EmbeddedResource Remove="Dto\新文件夹1\**" />
+		<EmbeddedResource Remove="Dto\新文件夹2\**" />
+		<EmbeddedResource Remove="Dto\新文件夹5\**" />
+		<None Remove="Dto\新文件夹1\**" />
+		<None Remove="Dto\新文件夹2\**" />
+		<None Remove="Dto\新文件夹5\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Oracle.ManagedDataAccess.Core" Version="23.9.0" />
+		<PackageReference Include="SqlSugarCore" Version="5.1.4.198" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="新文件夹\" />
+	</ItemGroup>
+
+</Project>
